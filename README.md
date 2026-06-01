@@ -92,7 +92,7 @@ ClientPro/
 ### Clone o repositório
 
 ```bash
-git clone https://github.com/ildemarribeiro/landpage-v1.0
+git clone https://github.com/ildemarribeiro/landpage-v1.0.git
 ```
 
 ### Acesse a pasta
@@ -201,7 +201,7 @@ Este projeto está licenciado sob a Licença MIT.
 
 Desenvolvido por **Ildemar Ribeiro**.
 
-GitHub: https://github.com/SEU-USUARIO
+GitHub: https://github.com/ildemarribeiro
 
 ---
 
